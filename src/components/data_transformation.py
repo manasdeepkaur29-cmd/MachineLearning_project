@@ -1,4 +1,3 @@
-
 import sys
 import os
 import numpy as np
@@ -75,8 +74,7 @@ class DataTransformation:
         try:
             train_df=pd.read_csv(train_data_path)
             test_df=pd.read_csv(test_data_path)
-            train_df = pd.read_csv(train_data_path)
-            test_df = pd.read_csv(test_data_path)
+           
 
             train_df.columns = train_df.columns.str.strip().str.replace(' ', '_').str.replace('/', '_')
             test_df.columns = test_df.columns.str.strip().str.replace(' ', '_').str.replace('/', '_')
